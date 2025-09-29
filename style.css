@@ -1,0 +1,60 @@
+body {
+    display: flex;
+    justify-content: center; /* Yatayda ortala */
+    align-items: center; /* Dikeyde ortala */
+    min-height: 100vh; /* Ekranın tamamını kapla */
+    margin: 0;
+    background-color: #f0f8ff; /* Açık mavi arka plan */
+    font-family: sans-serif;
+    flex-direction: column;
+}
+
+.container {
+    text-align: center;
+}
+
+/* Fotoğraf düzeni (Izgara/Grid) */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 sütun oluştur */
+    gap: 15px; /* Fotoğraflar arası boşluk */
+    margin-bottom: 30px;
+}
+
+.photo-grid img {
+    width: 200px; /* Fotoğraf genişliği */
+    height: 200px; /* Fotoğraf yüksekliği */
+    object-fit: cover; /* Fotoğrafı kesmeden kutuya sığdır */
+    border-radius: 15px; /* Köşeleri yuvarla */
+    border: 5px solid #a4c6e3; /* Kenarlık ekle */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Hafif gölge */
+    transition: transform 0.3s ease;
+}
+
+.photo-grid img:hover {
+    transform: scale(1.05); /* Üzerine gelince biraz büyüt */
+}
+
+/* Buton Stili */
+#ninniButonu {
+    padding: 15px 30px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    background-color: #6a5acd; /* Menekşe rengi */
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 0 5px 0 #483d8b;
+    transition: background-color 0.1s ease, transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+#ninniButonu:hover {
+    background-color: #7b68ee;
+}
+
+#ninniButonu:active {
+    background-color: #5b4da8;
+    box-shadow: 0 2px 0 #483d8b;
+    transform: translateY(3px); /* Tıklama hissi ver */
+}
